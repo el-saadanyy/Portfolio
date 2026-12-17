@@ -1,0 +1,36 @@
+# Dependencies & Build Output
+node_modules/
+dist/
+.vercel/
+
+# Environment & Secrets
+.env
+.env.*
+
+# Logs & Caches
+*.log
+npm-debug.log*
+__pycache__/
+*.py[cod]
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw Source Media (public/assets/ holds production derivatives)
+/Certificates/
+/egyhelp/
+/Naruto_Portfolio_Cropped_Screenshots/
+/Bot/
+/poses/
+/Me.JPG
+/Me2.JPG
+/ref.jfif
+/WhatsApp Image*
+/Mohamed_Elsaadany_CV.pdf
+/portfolio_projects_reference_guide.pdf
+/b30cbdc3-25d2-4bfa-9b66-6f3ea91a9e2a.webp
+/Fruit Slicing/
+/Certificates.zip

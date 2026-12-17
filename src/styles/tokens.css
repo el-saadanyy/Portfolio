@@ -1,0 +1,17 @@
+:root {
+  --bg-primary: #080808;
+  --bg-secondary: #111111;
+  --midnight-navy: #101827;
+  --suit-blue: #293e60;
+  --steel-blue: #526d99;
+  --text-primary: #f2f4f8;
+  --text-secondary: rgba(242, 244, 248, 0.66);
+  --text-muted: rgba(242, 244, 248, 0.44);
+  --border-subtle: rgba(242, 244, 248, 0.12);
+  --border-hover: rgba(242, 244, 248, 0.28);
+
+  --font-heading: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+}
